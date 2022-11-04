@@ -8,6 +8,6 @@ Welcome to the Laradock wiki!
 
 * [ERROR] Fatal error: Can't open and lock privilege tables: Table 'mysql.user' doesn't exist
 ```
-原因: 為資料表不存在
-解決方法: 再重新 copy mysql檔進去，或再 import database 一次
+* 原因: 為資料表不存在
+* 解決方法: 再重新 copy mysql檔進去，或再 import database 一次
 ```
