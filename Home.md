@@ -19,7 +19,7 @@ config/ 資料夾
  'name' => env('APP_NAME', 'Laravel'),
 
 ```
-* 取得 config 的值
+* **取得 config 的值**
 在 Laravel 應用程式中，可以利用 config() 取得設定檔中的值。
 ```
 <?php
