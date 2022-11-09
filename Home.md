@@ -27,7 +27,27 @@ config/ 資料夾
 
 config('app.name', 'Laravel');
 ```
+config() 的第一個參數表示設定值，第二個參數表示若設定值不存在的預設值。
 
+第一個參數的規則比較複雜一些：以 . 為分隔，第一個 . 之前表示 config/ 下的檔案名稱，第二個之後表示陣列的 Key，如果是多維陣列還可以再往下指定 Key。
+```
+<?php
+
+// config/app.php
+return [
+	'settings' => [
+		'foo' => true,
+		'bar' => [
+			'baz' => false,
+		],
+	],
+];
+
+config('app.settings.foo'); // true
+config('app.settings.bar.baz'); // false
+config('app.settings.miss'); // NULL
+config('app.settings.miss', 'default'); // default
+```
 
 ## 問題排除
 
