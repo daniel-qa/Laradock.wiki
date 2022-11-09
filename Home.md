@@ -48,6 +48,35 @@ config('app.settings.bar.baz'); // false
 config('app.settings.miss'); // NULL
 config('app.settings.miss', 'default'); // default
 ```
+### 外部服務連接
+Laravel 所有的設定都位於 config/ 資料夾下，建議先尋找要設定的值位於 config/ 的何處。例如要連接資料庫，設定位於 config/database.php。
+
+```
+<?php
+
+// config/database.php
+return [
+	  'default' => 'mysql',
+	  'connections' => [
+				// ...
+	      'pgsql' => [
+            'driver' => 'pgsql',
+            'url' => env('DATABASE_URL'),
+            'host' => env('DB_HOST', '127.0.0.1'),
+            'port' => env('DB_PORT', '5432'),
+            'database' => env('DB_DATABASE', 'artiv'),
+            'username' => env('DB_USERNAME', 'artiv'),
+            'password' => env('DB_PASSWORD', ''),
+            'charset' => 'utf8',
+            'prefix' => '',
+            'prefix_indexes' => true,
+            'schema' => 'public',
+            'sslmode' => 'prefer',
+        ],
+				// ...
+	  ],
+];
+```
 
 ## 問題排除
 
