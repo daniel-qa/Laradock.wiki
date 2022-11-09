@@ -14,7 +14,7 @@ config/ 資料夾
 
 .env 僅能使用 KEY=VALUE 格式，且都需要是字串型式。如果 Value 字串中有包含空白，可以用 "" 將其包括起來。
 
-利用 env() 這個函式去擷取 environment variable 的值  
+.利用 env() 這個函式去擷取 environment variable 的值  
 
  'name' => env('APP_NAME', 'Laravel'),
 
