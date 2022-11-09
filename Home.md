@@ -1,6 +1,6 @@
 Welcome to the Laradock wiki!
 
-# Configuration [#](https://ithelp.ithome.com.tw/articles/10237053)
+## 設定 Configuration [#](https://ithelp.ithome.com.tw/articles/10237053)
 
 
 
