@@ -2,8 +2,11 @@ Welcome to the Laradock wiki!
 
 ## 設定 Configuration [#](https://ithelp.ithome.com.tw/articles/10237053)
 
-
-
+* 應用程式設定
+```
+.env 檔
+config/ 資料夾
+```
 
 
 
