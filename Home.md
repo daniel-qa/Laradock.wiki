@@ -20,6 +20,7 @@ config/ 資料夾
 
 ```
 * **取得 config 的值**
+
 在 Laravel 應用程式中，可以利用 config() 取得設定檔中的值。
 ```
 <?php
