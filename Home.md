@@ -3,6 +3,17 @@ Welcome to the Laradock wiki!
 ## [設定 Configuration](https://github.com/daniel-qa/Laradock/wiki/%E8%A8%AD%E5%AE%9A-Configuration#%E8%A8%AD%E5%AE%9A-configuration-) [#](https://ithelp.ithome.com.tw/articles/10237053)
 
 
+## Rebuild
+
+```
+Rebuilding
+Go to laradock dir
+
+docker-compose down
+docker-compose build --no-cache {name_of_image}
+docker-compose up -d nginx mysql redis phpmyadmin
+```
+
 
 ## 問題排除
 
