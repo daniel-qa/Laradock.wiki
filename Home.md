@@ -6,7 +6,12 @@ Welcome to the Laradock wiki!
 ## Rebuilding
 >Rebuilding
 Go to laradock dir
+```
+docker-compose build --no-cache mysql
+docker-compose up -d  mysql
+```
 
+* ex2
 ```
 docker-compose down
 docker-compose build --no-cache {name_of_image}
