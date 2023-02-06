@@ -7,14 +7,11 @@ Welcome to the Laradock wiki!
 
 --no-cache如果您想要完全重建 ( docker-compose build --no-cache {container-name})，您可以使用該選項。
 
+Go to laradock dir
 ```
 docker-compose build --no-cache php-fpm 
 docker-compose build --no-cache nginx
-``` 
 
->Rebuilding
-Go to laradock dir
-```
 docker-compose build --no-cache mysql
 docker-compose up -d  mysql
 ```
