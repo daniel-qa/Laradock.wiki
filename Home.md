@@ -4,6 +4,9 @@ Welcome to the Laradock wiki!
 
 
 ## Rebuilding
+
+--no-cache如果您想要完全重建 ( docker-compose build --no-cache {container-name})，您可以使用該選項。
+
 >Rebuilding
 Go to laradock dir
 ```
