@@ -11,6 +11,8 @@ Go to laradock dir
 ```
 docker-compose build --no-cache php-fpm 
 docker-compose build --no-cache nginx
+docker-compose build --no-cache php-apache
+
 
 docker-compose build --no-cache mysql
 docker-compose up -d  mysql
