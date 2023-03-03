@@ -34,7 +34,7 @@ docker-compose up -d nginx mysql redis phpmyadmin
 * 解決方法: 再重新 copy mysql檔進去，或再 import database 一次
 ```
 
-* Service 'workspace' failed to build:
+* **Service 'workspace' failed to build:**
 * 解決方法:
 ```
 docker-compose build --no-cache workspace
