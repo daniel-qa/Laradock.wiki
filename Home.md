@@ -35,7 +35,7 @@ docker-compose up -d nginx mysql redis phpmyadmin
 ```
 
 * **Service 'workspace' failed to build:**
-* 解決方法:
 ```
+* 解決方法:
 docker-compose build --no-cache workspace
 ```
