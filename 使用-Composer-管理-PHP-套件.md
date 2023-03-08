@@ -19,4 +19,5 @@ psr/log 對 monolog/monolog 來說，就是一個相依套件，當你的套件�
 另外，在安裝訊息中，會出現一堆 suggests installing 的訊息，這是建議你去安裝這些它推薦的套件，這只是建議，有需要在下載即可。
 
 註：如果你有使用 git ，記得把 vendor 目錄加入 .gitignore 中，套件不需要被 commit。只要有 composer.lock 或 composer.json 在執行以下介紹的指令就能下載相關的套件了。
-使用 update
+
+### 使用 update
