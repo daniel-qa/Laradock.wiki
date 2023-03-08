@@ -4,12 +4,15 @@ https://www.runoob.com/w3cnote/composer-install-and-usage.html
 
 執行下列指令
 
+
 ```
 composer install
 
 composer update
 
 ```
+
+composer -V 檢查
 
 ## Composer 安装与使用
 
