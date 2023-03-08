@@ -21,3 +21,9 @@ psr/log 對 monolog/monolog 來說，就是一個相依套件，當你的套件�
 註：如果你有使用 git ，記得把 vendor 目錄加入 .gitignore 中，套件不需要被 commit。只要有 composer.lock 或 composer.json 在執行以下介紹的指令就能下載相關的套件了。
 
 ### 使用 update
+使用 install
+當你的專案中已經有 composer.lock，可以直接執行
+```
+composer install
+```
+Composer 就會安裝 composer.lock 中指定的套件及版本。
