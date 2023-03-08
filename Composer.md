@@ -12,8 +12,10 @@ composer update
 
 ```
 
-composer -V 檢查
-
+* 檢查
+```
+composer -V
+```
 ## Composer 安装与使用
 
 分类 [编程技术](https://www.runoob.com/w3cnote_genre/code)
