@@ -6,6 +6,12 @@ docker-compose exec -u laradock workspace bash
 
 ```
 
+使用 laradock 登入workspace容器(-u/--user)。
+
+laradock 預設用於開發的使用者帳號，如果不加上這個選項，會使用最高管理權限登入(root)。
+
+透過使用這個帳號登入，未來可能可以省去一些不必要的麻煩(ex:宿主機和虛擬機掛載目錄的權限問題)。
+
 
 
 
