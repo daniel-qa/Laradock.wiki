@@ -17,11 +17,11 @@ laradock 預設用於開發的使用者帳號，如果不加上這個選項，�
 workspace是laradock連結各個容器的重要容器
 
 * 測試 php 相關功能
-
+```
 php --version
 
 composer --version
-
+```
 
 ## 使用 Composer 管理套件
 
