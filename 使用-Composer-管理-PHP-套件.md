@@ -1,0 +1,18 @@
+http://blog.tonycube.com/2016/12/composer-php.html
+
+* 使用 Composer 管理套件
+
+這裡示範如何安裝 [monolog/monolog](https://packagist.org/packages/monolog/monolog) 套件。如果要順便練習，可以先建立一個空目錄，然後在其中做接下來的操作。
+使用 require
+在命令列切換到專案目錄下，輸入：
+composer require monolog/monolog
+指令執行完成後，在目錄下會出現 composer.json、composer.lock 兩個檔案及 vendor 目錄，安裝的套件會放在 vendor 目錄中。
+
+因為 monolog/monolog 有用到 [psr/log](https://packagist.org/packages/psr/log)，所以你在 vender 目錄中會看到除 monolog 目錄之外，還同時多了 psr 目錄，這是套件提供者的目錄名稱，在它之內則會有以套件名稱為名的目錄。
+
+psr/log 對 monolog/monolog 來說，就是一個相依套件，當你的套件越裝越多的時候，你也不用去煩惱如何管理，Composer 會幫你處理。
+
+另外，在安裝訊息中，會出現一堆 suggests installing 的訊息，這是建議你去安裝這些它推薦的套件，這只是建議，有需要在下載即可。
+
+註：如果你有使用 git ，記得把 vendor 目錄加入 .gitignore 中，套件不需要被 commit。只要有 composer.lock 或 composer.json 在執行以下介紹的指令就能下載相關的套件了。
+使用 update
