@@ -50,3 +50,21 @@ psr/log 對 monolog/monolog 來說，就是一個相依套件，當你的套件�
 composer install
 ```
 Composer 就會安裝 composer.lock 中指定的套件及版本。
+
+
+
+### 關於 composer.json 檔
+composer.json 是一個 json 資料格式的設定檔，提供資訊給 Composer，讓它知道要安裝什麼套件，及該套件的版本。
+內容如下：
+```
+{
+    "require": {
+        "monolog/monolog": "^1.21"
+    }
+}
+```
+### 關於 composer.lock 檔
+
+composer.lock 會明確列出這個專案中用到的套件及它的版本，可以用來確保其他人使用到同一個版本號的套件。
+**composer.lock 這個檔案不可以手動建立，它會在執行 install 或 update 之後自動產生或更新**。
+
