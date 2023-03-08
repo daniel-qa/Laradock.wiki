@@ -1,5 +1,14 @@
 http://blog.tonycube.com/2016/12/composer-php.html
 
+## 進入 workspace，使用 laradock 的身分，進行安裝 composer 套件
+```
+docker-compose exec -u laradock workspace bash
+
+```
+
+
+
+
 ## 使用 Composer 管理套件
 
 這裡示範如何安裝 [monolog/monolog](https://packagist.org/packages/monolog/monolog) 套件。如果要順便練習，可以先建立一個空目錄，然後在其中做接下來的操作。
