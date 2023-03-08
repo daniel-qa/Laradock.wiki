@@ -1,5 +1,16 @@
 https://www.runoob.com/w3cnote/composer-install-and-usage.html
 
+## 進入容器內，到程式中，有 composer.json 的資料夾
+
+執行下列指令
+
+```
+composer install
+
+composer update
+
+```
+
 ## Composer 安装与使用
 
 分类 [编程技术](https://www.runoob.com/w3cnote_genre/code)
