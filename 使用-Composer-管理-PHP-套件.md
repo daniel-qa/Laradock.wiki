@@ -12,7 +12,15 @@ laradock 預設用於開發的使用者帳號，如果不加上這個選項，�
 
 透過使用這個帳號登入，未來可能可以省去一些不必要的麻煩(ex:宿主機和虛擬機掛載目錄的權限問題)。
 
+* 關於workspace容器
 
+workspace是laradock連結各個容器的重要容器
+
+* 測試 php 相關功能
+
+php --version
+
+composer --version
 
 
 ## 使用 Composer 管理套件
