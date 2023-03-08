@@ -68,3 +68,16 @@ composer.json 是一個 json 資料格式的設定檔，提供資訊給 Composer
 composer.lock 會明確列出這個專案中用到的套件及它的版本，可以用來確保其他人使用到同一個版本號的套件。
 **composer.lock 這個檔案不可以手動建立，它會在執行 install 或 update 之後自動產生或更新**。
 
+### 何時用 install ? 何時用 update ?
+
+composer install 指令會先去找 composer.lock，如果有，則依其中所指定的版本安裝，無論該套件是否有新版本；如果沒有，則會讀取 composer.json 來安裝，並且產生 composer.lock。
+
+在沒有 composer.lock 檔的情況下，執行 composer install 的行為等同於 composer update 。
+
+使用 composer update 指令，會去讀取 composer.json，並且安裝最新版本，同時更新 composer.lock。
+
+**這裡所謂的「安裝最新版本」是指 composer.json 檔中該套件所指定的版本上限-**，如果你指定為固定版本，例如 1.0.0，那無論如何 update 都只會安裝該版本。
+
+假如你有修改過 composer.json 當你執行 composer install 時，Composer 會提醒你 composer.lock 及 composer.json 不同步，要求你執行 composer update。
+
+**一般來說，只有當你確定要更新套件版本，或是第一次下載套件時，才用 update**；如果你是從別人那裡拿到專案(例如github)，而專案目錄中已經有 composer.lock，**最安全的做法是使用 install，這樣可以確保安裝的套件版本和原專案的開發者使用的是同一個版本號。使用 update 的風險在於，你可能會安裝到最新的版本，而這有可能造成程式執行時因為不相容而發生錯誤。**
