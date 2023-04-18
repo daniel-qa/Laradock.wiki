@@ -9,3 +9,18 @@ docker-compose exec -u laradock workspace /bin/bash
 ```
 
 我們使用 laradock 登入workspace容器(-u/--user)。laradock 預設用於開發的使用者帳號，如果不加上這個選項，會使用最高管理權限登入(root)。透過使用這個帳號登入，未來可能可以省去一些不必要的麻煩(ex:宿主機和虛擬機掛載目錄的權限問題)。
+
+* 連線其他容器
+
+我們來測試看看跟其他容器是否通訊正常。不過我們得先裝下網路工具。
+```
+docker-compose exec workspace apt update
+docker-compose exec workspaece apt-get install net-tools iputils-ping
+```
+接著我們進到容起裡面來做～
+```
+ping -c5 nginx
+ping -c5 mariadb
+ping -c5 phpmyadmin
+ping -c5 php-fpm
+```
