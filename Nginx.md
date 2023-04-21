@@ -34,6 +34,8 @@ location ~ \.php$ {
 
 ***
 * 觀念
+
+> Nginx 的 fastcgi_pass 參數配置: unix 和 domain
 ```
 fastcgi_pass 是 Nginx 配置中的一個指令，它用於指定 FastCGI 協議的後端服務器。
 而 unix 和 domain 是 fastcgi_pass 指令中可用的兩種參數類型。
