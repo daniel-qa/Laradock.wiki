@@ -1,2 +1,32 @@
-* Nginx 設定
+### Nginx 設定
 
+* laradock 
+```
+server {
+    listen 80;
+    server_name example.com;
+    root /var/www/html;
+ 
+    location / {
+        index index.php;
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+ 
+    location ~ \.php$ {
+        include fastcgi_params;
+        fastcgi_pass php-fpm:9000;
+        fastcgi_index index.php;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    }
+}
+```
+
+* 原生
+```
+location ~ \.php$ {
+    fastcgi_pass 127.0.0.1:9000;
+    fastcgi_index index.php;
+    fastcgi_param SCRIPT_FILENAME /var/www/html$fastcgi_script_name;
+    include fastcgi_params;
+}
+```
