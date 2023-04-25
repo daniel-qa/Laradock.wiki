@@ -31,16 +31,4 @@ docker-compose up -d nginx mysql redis phpmyadmin
 ```
 
 
-## 問題排除
-
-* **[ERROR] Fatal error: Can't open and lock privilege tables: Table 'mysql.user' doesn't exist**
-```
-* 原因: 為資料表不存在
-* 解決方法: 再重新 copy mysql檔進去，或再 import database 一次
-```
-
-* **ERROR: Service 'workspace' failed to build : Build failed**
-```
-* 解決方法:
-docker-compose build --no-cache workspace
-```
+## [問題排除](https://github.com/daniel-qa/Laradock/wiki/%E5%95%8F%E9%A1%8C%E6%8E%92%E9%99%A4)
