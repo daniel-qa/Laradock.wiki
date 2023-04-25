@@ -10,7 +10,7 @@
 
 ## Rebuilding
 
---no-cache如果您想要完全重建 ( docker-compose build --no-cache {container-name})，您可以使用該選項。
+--no-cache 如果您想要完全重建 ( docker-compose build --no-cache {container-name})，您可以使用該選項。
 
 Go to laradock dir
 ```
