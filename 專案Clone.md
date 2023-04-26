@@ -5,5 +5,5 @@ laradock 專案如果複製至相同的主機，
 ```
 # Define the prefix of container names.
 # This is useful if you have multiple projects that use laradock to have separate containers per project.
-COMPOSE_PROJECT_NAME=laradock
+COMPOSE_PROJECT_NAME=laradock_en
 ```
