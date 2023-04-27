@@ -133,7 +133,7 @@ vendor
 ```
 看起來除了 **phpmailer目錄安裝了phpmailer在裡面之外**，主要還有 **autoload.php檔案以及composer目錄**。
 
-**原來要載入透過composer安裝的套件，需要先引用vendor/autoload.php檔案，然後就可以使用phpmailer**。寫一個簡單的程式測試一下：
+原來要載入透過composer安裝的套件，需要**先引用vendor/autoload.php檔案，然後就可以使用phpmailer**。寫一個簡單的程式測試一下：
 ```
 <?php
 require 'vendor/autoload.php';
