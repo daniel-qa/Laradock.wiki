@@ -1,6 +1,6 @@
 https://www.runoob.com/w3cnote/composer-install-and-usage.html
 
-## 進入容器內，到程式中，有 composer.json 的資料夾
+* 進入容器中的程式資料夾，有 composer.json 的資料夾
 
 執行下列指令
 
