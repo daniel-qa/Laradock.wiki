@@ -173,7 +173,21 @@ $phpmailer = new PHPMailer;
 ```
 所有套件都會放置在這個目錄，並且依照<vendor name>/<package name>的目錄結構來組織。
 ```
+* vendor/autoload.php
+```
+只要引用這個檔案，就可以載入套件中所有對外公開的類別。
+基本上每個套件都會定義自己的 autoload 規則，在安裝時，composer會把這些規則加入，
+這樣透過autoload.php就可以直接使用所有已安裝的類別。
+```
+```
+=====
 
+從這些地方可以看到，Composer這個套件管理工具，在設計上已經做了很周密的考量，
+只需要簡單指定要使用的套件及版本，一個指令就可以安裝完畢，
+引用一個膽案之後就能使用，這樣真的非常方便。
+所以目前幾乎所有的程式庫以及Framework，應該都逐漸在套用這個工具了。
+未來在開發PHP程式，恐怕最基本的工具也就是composer。
+```
 ## Composer 安装与使用
 
 分类 [编程技术](https://www.runoob.com/w3cnote_genre/code)
