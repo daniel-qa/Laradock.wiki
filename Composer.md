@@ -131,7 +131,7 @@ vendor
         │   └── pop3_article.txt
 ...下略
 ```
-看起來除了phpmailer目錄安裝了phpmailer在裡面之外，主要還有autoload.php檔案以及composer目錄。
+看起來除了phpmailer目錄安裝了phpmailer在裡面之外，主要還有 **autoload.php檔案以及composer目錄**。
 
 
 ## Composer 安装与使用
