@@ -16,6 +16,34 @@ composer update
 ```
 composer -V
 ```
+## Composer管理相依性 [#](https://ithelp.ithome.com.tw/articles/10136653)
+
+
+* 設定相依性
+
+在專案中使用composer時，首先要產生一個composer.json檔，裡面指定要使用的套件與版本。例如需要用phpmailer來寄信時，可以這樣指定：
+
+```
+{
+	"require": {
+		"phpmailer/phpmailer": "~5.2.7"
+	}
+}
+```
+然後執行安裝：
+```
+eng-Hsu-Pingteki-MacBook-Air:2-1a fillano$ composer install
+Loading composer repositories with package information
+Installing dependencies (including require-dev)
+  - Installing phpmailer/phpmailer (v5.2.7)
+    Downloading: 100%         
+
+Writing lock file
+Generating autoload files
+Feng-Hsu-Pingteki-MacBook-Air:2-1a fillano$
+```
+
+
 ## Composer 安装与使用
 
 分类 [编程技术](https://www.runoob.com/w3cnote_genre/code)
