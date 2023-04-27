@@ -2,7 +2,6 @@ https://ithelp.ithome.com.tw/articles/10219270
 
 laradock會自動啟動workspace這個容器 
 
-在下完這的命令以後，會在原本建立的 laravel-tutorial 目錄下多一個 tutorial_blog 目錄。並且裡面有基本Laravel的環境。
 
 https://ericwu.asia/archives/318
 
