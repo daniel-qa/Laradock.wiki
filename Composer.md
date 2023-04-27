@@ -42,6 +42,96 @@ Writing lock file
 Generating autoload files
 Feng-Hsu-Pingteki-MacBook-Air:2-1a fillano$
 ```
+這樣就安裝好了。看一看到底裝了什麼：
+```
+Feng-Hsu-Pingteki-MacBook-Air:2-1a fillano$ ls -l
+total 16
+-rw-r--r--  1 fillano  staff    66 10 11 18:15 composer.json
+-rw-r--r--  1 fillano  staff  2330 10 11 18:16 composer.lock
+drwxr-xr-x  5 fillano  staff   170 10 11 18:16 vendor
+```
+根據目錄中的檔案可以發現，本來只有composer.json檔案，安裝之後多了一個composer.lock檔案以及vendor目錄。先看一下composer.lock的內容：
+
+```
+Feng-Hsu-Pingteki-MacBook-Air:2-1a fillano$ cat composer.lock
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at http://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file"
+    ],
+    "hash": "065c23f92d5ae579cb91beff67f41196",
+    "packages": [
+        {
+            "name": "phpmailer/phpmailer",
+            "version": "v5.2.7",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/PHPMailer/PHPMailer.git",
+                "reference": "8717a79565b2c0ed67f851d70e1949febdf3b226"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/PHPMailer/PHPMailer/zipball/8717a79565b2c0ed67f851d70e1949febdf3b226",
+                "reference": "8717a79565b2c0ed67f851d70e1949febdf3b226",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.0.0"
+            },
+            "require-dev": {
+                "phpdocumentor/phpdocumentor": "*",
+                "phpunit/phpunit": "*"
+            },
+            "type": "library",
+            "autoload": {
+                "classmap": [
+                    "class.phpmailer.php",
+                    "class.pop3.php",
+                    "class.smtp.php"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-2.1"
+            ],
+            "authors": [
+....下略
+```
+
+看起來是剛剛安裝套件的資訊。
+
+再看一下vendor目錄有什麼東西：
+```
+Feng-Hsu-Pingteki-MacBook-Air:2-1a fillano$ tree vendor
+vendor
+├── autoload.php
+├── composer
+│   ├── ClassLoader.php
+│   ├── autoload_classmap.php
+│   ├── autoload_namespaces.php
+│   ├── autoload_real.php
+│   └── installed.json
+└── phpmailer
+    └── phpmailer
+        ├── LICENSE
+        ├── PHPMailerAutoload.php
+        ├── README.md
+        ├── changelog.md
+        ├── class.phpmailer.php
+        ├── class.pop3.php
+        ├── class.smtp.php
+        ├── composer.json
+        ├── docs
+        │   ├── Callback_function_notes.txt
+        │   ├── DomainKeys_notes.txt
+        │   ├── Note_for_SMTP_debugging.txt
+        │   ├── extending.html
+        │   ├── faq.html
+        │   ├── generatedocs.sh
+        │   └── pop3_article.txt
+...下略
+```
+看起來除了phpmailer目錄安裝了phpmailer在裡面之外，主要還有autoload.php檔案以及composer目錄。
 
 
 ## Composer 安装与使用
