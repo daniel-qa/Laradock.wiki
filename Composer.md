@@ -100,7 +100,7 @@ Feng-Hsu-Pingteki-MacBook-Air:2-1a fillano$ cat composer.lock
 
 看起來是剛剛安裝套件的資訊。
 
-再看一下vendor目錄有什麼東西：
+再看一下 **vendor** 目錄有什麼東西：
 ```
 Feng-Hsu-Pingteki-MacBook-Air:2-1a fillano$ tree vendor
 vendor
