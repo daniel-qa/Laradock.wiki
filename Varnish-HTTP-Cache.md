@@ -1,4 +1,4 @@
-* Varnish HTTP-Cache
+* **Varnish HTTP-Cache**
 
 Varnish 是一種流行的 HTTP 緩存反向代理，它可以通過在內存中緩存頻繁請求的內容來**顯著提高 Web 應用程序的性能和可擴展性**。
 
