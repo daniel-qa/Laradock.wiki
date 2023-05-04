@@ -17,5 +17,5 @@ whoops looks like something went wrong.
 
 如果保存上传测试还是不行，则看下根目录下是否有.env文件，有的话，
 ```
-打开将其中的APP_DEBUG=false修改为APP_DEBUG=true即可
+打开将其中的 APP_DEBUG=false 修改为 APP_DEBUG=true 即可
 ```
