@@ -4,9 +4,11 @@
 ### 配置队列驱动程序：
 在 Laradock 中，你需要在 Laravel 应用程序的 **.env 文件中配置队列驱动程序**。
 
-Laravel 支持多种队列驱动程序，包括数据库（database）、Redis（redis）、Beanstalkd（beanstalkd）等。
+Laravel 支持多种队列驱动程序，包括数据库（**database**）、Redis（**redis**）、Beanstalkd（**beanstalkd**）等。
 
-你可以根据需求选择适合的驱动程序。**在 .env 文件中设置 QUEUE_CONNECTION 变量**来指定使用的队列驱动程序。
+你可以根据需求选择适合的驱动程序。
+
+**在 .env 文件中设置 QUEUE_CONNECTION 变量**来指定使用的队列驱动程序。
 
 ### 启动队列处理器：
 Laradock 中通常会有一个专门的容器用于运行队列处理器，一般命名为 php-worker。这个容器中会运行一个后台的队列处理器，例如 Laravel 中的 php artisan queue:work 命令。这个处理器会不断地监听队列中是否有任务需要处理，并在任务到来时执行相应的任务逻辑。
