@@ -85,3 +85,5 @@ docker-compose up -d workspace php-worker
 docker-compose exec workspace bash
 php artisan queue:work
 ```
+
+现在，Laravel 的队列 worker 将在 php-worker 容器中运行，并处理队列中的后台任务。
