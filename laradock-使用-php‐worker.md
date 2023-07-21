@@ -1,5 +1,5 @@
 
-"php-worker" 是指用于**处理后台任务的 PHP 容器**，例如 Laravel **队列任务(queue)**。
+**php-worker** 是指用于**处理后台任务的 PHP 容器**，例如 Laravel **队列任务(queue)**。
 
 通常，php-worker 的定义类似于 workspace 的定义，但是它使用了一个不同的 Docker 镜像，其中包含了队列处理器（如 supervisord）。
 
