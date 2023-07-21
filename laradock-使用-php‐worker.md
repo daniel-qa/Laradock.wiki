@@ -3,7 +3,7 @@
 
 通常，php-worker 的定义**类似于 workspace 的定义**，但是它**使用了一个不同的 Docker 镜像**，其中包含了队列处理器（如 **supervisord**）。
 
-###  一个简单的 docker-compose.yml 示例可能如下所示：
+###  一个简单的 docker-compose.yml 示例如下所示：
 ```
 version: '3'
 
