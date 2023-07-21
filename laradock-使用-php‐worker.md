@@ -57,3 +57,21 @@ COPY ./path/to/supervisord.conf /etc/supervisor/conf.d/supervisord.conf
 # Start Supervisor as the main process
 CMD ["/usr/bin/supervisord", "-n", "-c", "/etc/supervisor/conf.d/supervisord.conf"]
 ```
+
+* 設置 Supervisor 配置文件（supervisord.conf），其中包含 Laravel 队列 worker 的设置
+
+这将确保在容器中正确启动队列处理器。示例如下：
+
+```
+[program:laravel-worker]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/artisan queue:work --tries=3 --delay=3
+autostart=true
+autorestart=true
+user=www-data
+numprocs=4
+redirect_stderr=true
+stdout_logfile=/var/www/storage/logs/worker.log
+```
+
+
