@@ -34,3 +34,26 @@ networks:
   laravel:
     driver: bridge
 ```
+
+*  php-worker 服务的 Dockerfile 
+
+確保在 Dockerfile 中，你使用了适当的基础镜像，并安装了 Laravel 需要的 PHP 扩展和队列处理器（如 supervisord）。示例如下：
+
+```
+# Use an appropriate PHP version image, for example:
+FROM php:7.4-fpm
+
+# Install required PHP extensions (add any others your Laravel app needs)
+RUN docker-php-ext-install pdo pdo_mysql
+
+# Install Supervisor for queue workers
+RUN apt-get update && apt-get install -y supervisor
+
+# Copy Supervisor configuration
+COPY ./path/to/supervisord.conf /etc/supervisor/conf.d/supervisord.conf
+
+# Other configurations and setup for your php-worker container go here
+
+# Start Supervisor as the main process
+CMD ["/usr/bin/supervisord", "-n", "-c", "/etc/supervisor/conf.d/supervisord.conf"]
+```
