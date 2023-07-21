@@ -87,3 +87,5 @@ php artisan queue:work
 ```
 
 现在，Laravel 的队列 worker 将在 php-worker 容器中运行，并处理队列中的后台任务。
+
+这是一个基本的设置，可以帮助你在 laradock 中使用 php-worker 容器来处理 Laravel 队列任务。
