@@ -73,5 +73,15 @@ numprocs=4
 redirect_stderr=true
 stdout_logfile=/var/www/storage/logs/worker.log
 ```
+注意：你需要根据自己的项目结构和需求进行适当的配置。
 
+* 令启动 workspace php-worker
+```
+docker-compose up -d workspace php-worker
+```
 
+* 进入到 workspace 容器中，然后在 Laravel 项目目录中运行队列 worker：
+```
+docker-compose exec workspace bash
+php artisan queue:work
+```
