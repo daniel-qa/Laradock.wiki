@@ -35,7 +35,7 @@ networks:
     driver: bridge
 ```
 
-*  php-worker 服务的 Dockerfile 
+### php-worker 服务的 Dockerfile 
 
 確保在 Dockerfile 中，你使用了适当的基础镜像，并安装了 Laravel 需要的 PHP 扩展和队列处理器（如 supervisord）。示例如下：
 
