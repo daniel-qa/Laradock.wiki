@@ -1,4 +1,49 @@
+* **1. ies3-worker.conf**
 
+```
+[program:laravel-worker]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/artisan queue:work schedule:run --sleep=3 --tries=3 --daemon
+autostart=true
+autorestart=true
+numprocs=8
+user=laradock
+redirect_stderr=true 
+```
+
+* Command 說明
+
+```
+command=php /var/www/artisan queue:work schedule:run --sleep=3 --tries=3 --daemon
+```
+
+这是**要在 Supervisor中运行的命令**。
+
+它告诉 Supervisor **启动 Laravel队列处理器**，并执行**queue:work schedule:run命令。--sleep=3**
+
+表示**每个任务处理后，进程会休眠3秒**，
+
+**--tries=3表示在任务失败的情况下，最多会尝试处理3次**，
+
+**--daemon表示以守护进程（daemon）模式运行**，即在后台持续运行。
+
+
+* **2. laravel-worker.conf**
+
+```
+[program:laravel-worker]
+process_name=%(program_name)s_%(process_num)02d
+##command=php /var/www/coreapi/index.php jobs workers  --sleep=3 --tries=3 --daemon
+command=php /var/www/coreapi/index.php jobs workers
+autostart=true
+autorestart=true
+numprocs=1
+user=laradock
+redirect_stderr=true
+```
+
+
+****
 在 Laradock 中，Queue 的运作主要是通过 Laravel 提供的队列服务来实现的。Laradock 是一个 Docker 容器环境，它为 Laravel 应用程序提供了一个本地开发和部署环境。下面是 Laradock 中 Queue 是如何工作的基本步骤：
 
 ### 配置队列驱动程序：
