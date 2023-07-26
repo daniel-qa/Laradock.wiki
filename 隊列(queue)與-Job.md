@@ -20,7 +20,16 @@ queue 使用排隊方式將 Job 放入內, 在依照順序先進先出, 依序�
 
 ### 二、建立 Job 
 
-* 使用 artisan 建立
+1. 使用 artisan 建立
 ```
     php artisan make:job Usermailer
 ```
+2. 建立後 Job 會預先引入幾個特徵
+
+Dispatchable: 引入一些 function 供 queue 操作 job
+
+Queueable: 提供方法操作 Job 要放到哪一個 queue 中
+
+InteractsWithQueue: 控制 job 與 queue 關係 e.g. 將 Job 重新加回 queue 中或從中刪除 Job
+
+SerializesModel: (反)序列化 Eloquent model
