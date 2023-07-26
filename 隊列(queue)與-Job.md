@@ -122,3 +122,5 @@ dispatch()->delay(5) 設定要延遲多久, 可以給秒數或是 DateTimeCarbon
 ```
 release() 將 Job 放回到 queue
 ```
+
+若要在過程中刪除 Job, 可以下 return 表示該 Job 已完成不用回到 queue 中
