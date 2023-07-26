@@ -71,3 +71,49 @@ dispatch()->delay(5) 設定要延遲多久, 可以給秒數或是 DateTimeCarbon
 
 --queue=num1,num2 設定 queue num1 優先執行於 num2
 
+3. 失敗例外處理
+
+* function handle(): 每次執行 Job 時會同時執行 handle()
+```
+
+    public function handle() {
+         // 判斷該 Jobs 已執行 5 次
+         if ( $this->attempts() > 5 ) {
+             // ... 要執行的動作
+             // e.g. 移至執行失敗資料表
+         }
+    }
+```
+* function failed(): Job 執行失敗時要做的事情`
+```
+    // 執行失敗會會移至 failed 資料表中
+    public function failed() {
+        // ... 失敗要做的事情
+    }
+```
+
+* 在 AppServiceProvider 的 boot() 方法建立全域 failed() 方法
+```
+    public function boot() {
+        Queue::failing(function ( JobFailed $event ) {
+            // ... 要做的事情
+        }
+    }
+```
+* artisan failed 相關語法
+```
+    # 顯示失敗的 job 清單
+    php artisan queue:failed
+
+    # 使用 ID 重新執行失敗 Job
+    php artisan queue:retry 9
+
+    # 重新執行所有失敗 Job
+    php artisan queue:retry all
+
+    # 刪除失敗 Job
+    php artisan queue:forget 5
+
+    # 刪除所有失敗的 Job
+    php artisan queue:flush
+```
