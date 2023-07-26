@@ -34,3 +34,21 @@ Queueable: 提供方法操作 Job 要放到哪一個 queue 中
 InteractsWithQueue: 控制 job 與 queue 關係 e.g. 將 Job 重新加回 queue 中或從中刪除 Job
 
 SerializesModel: (反)序列化 Eloquent model
+
+### 三、指派 Job
+
+1.全域 dispatch() 方法
+```
+    $userMailer = new UserMailer(3);
+    
+    \App\Jobs\Usermailer::dispatch($userMailer);
+```
+
+dispatch() 接其他方法設定指派方式
+
+dispatch()->onConnection('redis') 設定要使用哪種方式加入 queue ( **config/queue.php** )
+
+dispatch()->onQueue('high') 設定要推入哪一個 queue 名稱中
+
+dispatch()->delay(5) 設定要延遲多久, 可以給秒數或是 DateTimeCarbon 實例
+
