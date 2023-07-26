@@ -54,7 +54,20 @@ dispatch()->delay(5) 設定要延遲多久, 可以給秒數或是 DateTimeCarbon
 
 ### 四、執行 queue
 
-artisan 執行
+1. artisan 執行
 ```
     php artisan queue:work
 ```
+
+2. queue:work 參數
+
+後面第一個參數指定使用哪一個連結 ( config/queue.php )
+
+--timeout 設定可執行時間長度
+
+--sleep 設定每次執行 Job 間隔多久
+
+--tries 設定最大嘗試執行 Job 次數
+
+--queue=num1,num2 設定 queue num1 優先執行於 num2
+
