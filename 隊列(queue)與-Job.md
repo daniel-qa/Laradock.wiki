@@ -1,3 +1,5 @@
+https://ithelp.ithome.com.tw/articles/10304035
+
 ### 一、隊列(queue)與 Job
 
 queue 使用排隊方式將 Job 放入內, 在依照順序先進先出, 依序執行 Job
