@@ -52,3 +52,9 @@ dispatch()->onQueue('high') 設定要推入哪一個 queue 名稱中
 
 dispatch()->delay(5) 設定要延遲多久, 可以給秒數或是 DateTimeCarbon 實例
 
+### 四、執行 queue
+
+artisan 執行
+```
+    php artisan queue:work
+```
