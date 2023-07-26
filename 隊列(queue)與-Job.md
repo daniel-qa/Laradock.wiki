@@ -117,3 +117,8 @@ dispatch()->delay(5) 設定要延遲多久, 可以給秒數或是 DateTimeCarbon
     # 刪除所有失敗的 Job
     php artisan queue:flush
 ```
+
+4. 控制 queue
+```
+release() 將 Job 放回到 queue
+```
