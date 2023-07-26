@@ -24,6 +24,7 @@ queue 使用排隊方式將 Job 放入內, 在依照順序先進先出, 依序�
 ```
     php artisan make:job Usermailer
 ```
+
 2. 建立後 Job 會預先引入幾個特徵
 
 Dispatchable: 引入一些 function 供 queue 操作 job
