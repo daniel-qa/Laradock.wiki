@@ -19,3 +19,8 @@ queue 使用排隊方式將 Job 放入內, 在依照順序先進先出, 依序�
 與 Storage 類似, 設定名稱與 儲存方式(driver)、儲存位置... 等
 
 ### 二、建立 Job 
+
+* 使用 artisan 建立
+```
+    php artisan make:job Usermailer
+```
