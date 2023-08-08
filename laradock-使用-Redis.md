@@ -15,3 +15,12 @@ REDIS_PORT=6379
 ```
 docker-compose up -d redis
 ```
+
+* 設定 Laravel 來使用 Redis：
+
+在 Laravel 項目中的 .env 檔案中，確保你的 CACHE_DRIVER 和 QUEUE_CONNECTION 設定使用了 redis：
+
+```
+CACHE_DRIVER=redis
+QUEUE_CONNECTION=redis
+```
