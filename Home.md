@@ -1,4 +1,4 @@
-* [laradock 使用 Redis]()
+* [laradock 使用 Redis](https://github.com/daniel-qa/Laradock/wiki/laradock-%E4%BD%BF%E7%94%A8-Redis)
 
 * [laradock 使用 php-worker](https://github.com/daniel-qa/Laradock/wiki/laradock-%E4%BD%BF%E7%94%A8-php%E2%80%90worker)
 > - [Laradock 中如何使用 queue](https://github.com/daniel-qa/Laradock/wiki/Laradock-%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-queue) 
