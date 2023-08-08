@@ -54,7 +54,7 @@ QUEUE_CONNECTION=predis
 
 ```
 
-* 可以使用以下命令來檢查目前隊列中的作業數量：
+* 檢查目前隊列中的作業數量：
 
 ```
 php artisan queue:work --status
