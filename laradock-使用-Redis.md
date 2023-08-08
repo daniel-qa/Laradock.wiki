@@ -29,7 +29,7 @@ Laravel 的快取和佇列將使用 Redis 來進行操作。
 
 運行 Laravel 佇列監聽器：
 
-* 3.打開終端機，導航到 Laravel 項目目錄，然後執行以下命令來啟動佇列監聽器：(要進到 workspace 容器: docker-compose exec -u laradock workspace bash)
+* 3.打開終端機，導航到 Laravel 項目目錄，然後執行以下命令來啟動佇列監聽器：(進到 workspace 容器: docker-compose exec -u laradock workspace bash)
 ```
 php artisan queue:work
 ```
