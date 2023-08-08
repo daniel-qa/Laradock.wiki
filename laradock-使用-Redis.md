@@ -37,3 +37,20 @@ php artisan queue:work
 這將啟動佇列監聽器，讓你的 Laravel 項目可以處理佇列作業。
 
 現在你已經在 Laradock 中成功設置和運行了 Redis 伺服器，並且可以在 Laravel 項目中使用它來進行快取和佇列操作。
+
+***
+### 補充:
+* 使用 php redis 的設定名稱(就叫 redis)
+```
+CACHE_DRIVER=redis
+QUEUE_CONNECTION=redis
+```
+
+
+* 使用 predis 的設定名稱
+```
+CACHE_DRIVER=predis
+QUEUE_CONNECTION=predis
+
+```
+
