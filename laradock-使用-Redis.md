@@ -24,3 +24,4 @@ Laravel 的快取和佇列將使用 Redis 來進行操作。
 CACHE_DRIVER=redis
 QUEUE_CONNECTION=redis
 ```
+Laravel 的快取和佇列將使用 Redis 來進行操作。
