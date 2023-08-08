@@ -1,3 +1,5 @@
+* [laradock 使用 Redis]()
+
 * [laradock 使用 php-worker](https://github.com/daniel-qa/Laradock/wiki/laradock-%E4%BD%BF%E7%94%A8-php%E2%80%90worker)
 > - [Laradock 中如何使用 queue](https://github.com/daniel-qa/Laradock/wiki/Laradock-%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-queue) 
 > - [queue 的 schuldr 和 worker差別](https://github.com/daniel-qa/Laradock/wiki/queue-%E7%9A%84-schuldr-%E5%92%8C-worker%E5%B7%AE%E5%88%A5)
