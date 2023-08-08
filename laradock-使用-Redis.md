@@ -1,1 +1,17 @@
-laradock 使用 Redis
+### laradock 使用 Redis
+
+* 啟動 Redis 容器：
+
+在 .env 檔案中，確保以下 Redis 相關的設定是正確的：
+
+```
+REDIS_HOST=redis
+REDIS_PORT=6379
+```
+
+確保 REDIS_HOST 設定為 redis，這將使 Laravel 項目可以使用容器內的 Redis 服務。
+
+然後，在 Laradock 目錄中，執行以下命令來啟動 Redis 容器：
+```
+docker-compose up -d redis
+```
