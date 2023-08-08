@@ -1,6 +1,6 @@
 ### laradock 使用 Redis
 
-* 啟動 Redis 容器：
+* 1.啟動 Redis 容器：
 
 在 .env 檔案中，確保以下 Redis 相關的設定是正確的：
 
@@ -16,7 +16,8 @@ REDIS_PORT=6379
 docker-compose up -d redis
 ```
 Laravel 的快取和佇列將使用 Redis 來進行操作。
-* 設定 Laravel 來使用 Redis：
+
+* 2. 設定 Laravel 來使用 Redis：
 
 在 Laravel 項目中的 .env 檔案中，確保你的 CACHE_DRIVER 和 QUEUE_CONNECTION 設定使用了 redis：
 
@@ -28,7 +29,7 @@ Laravel 的快取和佇列將使用 Redis 來進行操作。
 
 運行 Laravel 佇列監聽器：
 
-打開終端機，導航到 Laravel 項目目錄，然後執行以下命令來啟動佇列監聽器：
+* 3.打開終端機，導航到 Laravel 項目目錄，然後執行以下命令來啟動佇列監聽器：
 ```
 php artisan queue:work
 ```
