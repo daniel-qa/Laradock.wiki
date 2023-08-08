@@ -25,3 +25,10 @@ CACHE_DRIVER=redis
 QUEUE_CONNECTION=redis
 ```
 Laravel 的快取和佇列將使用 Redis 來進行操作。
+
+運行 Laravel 佇列監聽器：
+
+打開終端機，導航到 Laravel 項目目錄，然後執行以下命令來啟動佇列監聽器：
+```
+php artisan queue:work
+```
