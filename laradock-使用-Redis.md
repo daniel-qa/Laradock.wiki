@@ -67,3 +67,9 @@ php artisan queue:work --status
 ```
 php artisan queue:work --list
 ```
+
+* 常用參數
+```
+php artisan queue -V
+
+```
