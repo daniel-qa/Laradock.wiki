@@ -54,3 +54,16 @@ QUEUE_CONNECTION=predis
 
 ```
 
+* 可以使用以下命令來檢查目前隊列中的作業數量：
+
+```
+php artisan queue:work --status
+```
+
+* 列出所有隊列名稱：
+
+如果你想要知道目前系統中所有的隊列名稱，可以使用以下命令：
+
+```
+php artisan queue:work --list
+```
