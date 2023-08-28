@@ -1,6 +1,6 @@
 ## laradock 的重啟
 
-啟動 apaceh，也會啟動 php-fpm, workspace
+啟動 apache，也會啟動 php-fpm, workspace
 
 
 ```
