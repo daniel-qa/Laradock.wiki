@@ -28,6 +28,8 @@ cd /web/laradock
 docker-compose up -d apache2
 docker-compose up -d mysql
 docker-compose up -d phpmyadmin
+
+# 下面也會一併啟動
 #docker-compose up -d php-fpm
 #docker-compose up -d workspace
 #docker-compose up -d docker-in-docker
