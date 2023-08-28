@@ -18,3 +18,18 @@ laradock_apache2_1 is up-to-date
 
 
 * **Exit 255** 情況下的重啟
+
+start.sh
+```
+#!/bin/bash
+
+cd /web/laradock
+
+docker-compose up -d apache2
+docker-compose up -d mysql
+docker-compose up -d phpmyadmin
+#docker-compose up -d php-fpm
+#docker-compose up -d workspace
+#docker-compose up -d docker-in-docker
+
+```
