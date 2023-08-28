@@ -17,4 +17,4 @@ laradock_apache2_1 is up-to-date
 * 如果你想要一次性启动整个 Laradock 项目中的容器，你应该使用 **up -d** 命令。如果你只想启动某个特定的容器，你可以使用 start 命令。
 
 
-* Exit 255 情況下的重啟
+* **Exit 255** 情況下的重啟
