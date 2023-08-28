@@ -1,4 +1,4 @@
-* [laradock 的重啟]()
+* [laradock 的重啟](https://github.com/daniel-qa/Laradock/wiki/laradock-%E7%9A%84%E9%87%8D%E5%95%9F)
 * [laradock 使用 php artisn](https://github.com/daniel-qa/Laradock/wiki/laradock-%E4%BD%BF%E7%94%A8-php-artisn)
 * [laradock 使用 Redis](https://github.com/daniel-qa/Laradock/wiki/laradock-%E4%BD%BF%E7%94%A8-Redis)
 > * [laravel-horizon 中安装 phpredis](https://github.com/daniel-qa/Laradock/wiki/laravel%E2%80%90horizon-%E4%B8%AD%E5%AE%89%E8%A3%85-phpredis)
