@@ -25,4 +25,19 @@ sudo find /path/to/your/laravel/root/directory -type f -exec chmod 644 {} \;
 ```
 sudo find /path/to/your/laravel/root/directory -type d -exec chmod 755 {} \;
 ```
+**Your user as owner**
 
+我更喜歡擁有所有目錄和文件（這使得處理所有事情變得更加容易），所以，轉到你的 laravel 根目錄：
+```
+cd /var/www/html/laravel >> assuming this is your current root directory
+```
+```
+sudo chown -R $USER:www-data 。
+```
+
+然後我給我自己和網頁伺服器權限：
+
+```
+sudo find . -type f -exec chmod 664 {} \;   
+sudo find . -type d -exec chmod 775 {} \;
+```
