@@ -15,6 +15,8 @@ sudo chown -R www-data:www-data /path/to/your/laravel/root/directory
 sudo usermod -a -G www-data ubuntu
 ```
 
+**當然，這假設您的網頁伺服器以 www-data（Homestead 預設值）運行，並且您的使用者是 ubuntu（如果您使用 Homestead，則為 vagrant）。**
+
 然後將所有目錄設定為 755，將檔案設定為 644...設定檔案權限
 ```
 sudo find /path/to/your/laravel/root/directory -type f -exec chmod 644 {} \;    
@@ -24,4 +26,3 @@ sudo find /path/to/your/laravel/root/directory -type f -exec chmod 644 {} \;
 sudo find /path/to/your/laravel/root/directory -type d -exec chmod 755 {} \;
 ```
 
-當然，這假設您的網頁伺服器以 www-data（Homestead 預設值）運行，並且您的使用者是 ubuntu（如果您使用 Homestead，則為 vagrant）。
