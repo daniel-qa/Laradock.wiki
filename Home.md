@@ -1,4 +1,4 @@
-* [laradock 的目錄權限設定]()
+* [laradock 的目錄權限設定](https://github.com/daniel-qa/Laradock/wiki/laradock-%E7%9A%84%E7%9B%AE%E9%8C%84%E6%AC%8A%E9%99%90%E8%A8%AD%E5%AE%9A)
 
 * [laradock 的重啟](https://github.com/daniel-qa/Laradock/wiki/laradock-%E7%9A%84%E9%87%8D%E5%95%9F)
 * [laradock 使用 php artisn](https://github.com/daniel-qa/Laradock/wiki/laradock-%E4%BD%BF%E7%94%A8-php-artisn)
