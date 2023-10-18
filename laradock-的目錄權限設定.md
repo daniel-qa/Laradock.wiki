@@ -14,3 +14,5 @@ sudo chown -R www-data:www-data /path/to/your/laravel/root/directory
 ```
 sudo usermod -a -G www-data ubuntu
 ```
+
+當然，這假設您的網頁伺服器以 www-data（Homestead 預設值）運行，並且您的使用者是 ubuntu（如果您使用 Homestead，則為 vagrant）。
