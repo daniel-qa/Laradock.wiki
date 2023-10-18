@@ -60,3 +60,10 @@ sudo chmod -R ug+rwx storage bootstrap/cache
 ```
 
 現在，您很安全，您的網站可以正常運行，並且您可以相當輕鬆地處理文件
+
+
+***
+* 補充說明:
+```
+ug+rwx: 这是权限设置部分，它表示为用户（User）和所属群组（Group）添加读取、写入和执行权限（rwx）。
+```
