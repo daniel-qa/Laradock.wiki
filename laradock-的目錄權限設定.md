@@ -16,6 +16,11 @@ sudo usermod -a -G www-data ubuntu
 ```
 ```
 sudo usermod -a -G www-data rd
+
+# 查詢使用者所屬 group
+groups rd
+rd : rd adm cdrom sudo dip www-data plugdev lxd docker
+
 ```
 
 
