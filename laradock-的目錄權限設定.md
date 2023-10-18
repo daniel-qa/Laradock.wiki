@@ -20,7 +20,8 @@ sudo usermod -a -G www-data ubuntu
 sudo find /path/to/your/laravel/root/directory -type f -exec chmod 644 {} \;    
 ```
 設定目錄權限
-
+```
 sudo find /path/to/your/laravel/root/directory -type d -exec chmod 755 {} \;
+```
 
 當然，這假設您的網頁伺服器以 www-data（Homestead 預設值）運行，並且您的使用者是 ubuntu（如果您使用 Homestead，則為 vagrant）。
