@@ -66,4 +66,7 @@ sudo chmod -R ug+rwx storage bootstrap/cache
 * 補充說明:
 ```
 ug+rwx: 这是权限设置部分，它表示为用户（User）和所属群组（Group）添加读取、写入和执行权限（rwx）。
+
+storage 目录和 bootstrap/cache 目录通常与 Laravel 的專案项目一起存在。
+
 ```
