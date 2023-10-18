@@ -41,3 +41,12 @@ sudo chown -R $USER:www-data 。
 sudo find . -type f -exec chmod 664 {} \;   
 sudo find . -type d -exec chmod 775 {} \;
 ```
+
+然後賦予Web伺服器讀寫儲存和快取的權限
+
+無論您採用哪種方式設置，您都需要向網頁伺服器授予儲存、快取以及網路伺服器需要上傳或寫入的任何其他目錄的讀寫權限（取決於您的情況），因此請執行上面bashy 中的命令：
+
+```
+sudo chgrp -R www-data storage bootstrap/cache
+sudo chmod -R ug+rwx storage bootstrap/cache
+```
