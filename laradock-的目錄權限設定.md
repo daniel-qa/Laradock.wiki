@@ -1,2 +1,16 @@
 [如何設定 Laravel 的檔案權限？](https://stackoverflow.com/questions/30639174/how-to-set-up-file-permissions-for-laravel)
 
+基本上有兩種方法可以設定您的所有權和權限。您要么賦予自己所有權，要么讓網頁伺服器成為所有文件的所有者。
+
+Web 伺服器作為所有者（大多數人這樣做的方式，以及 Laravel 文件的方式）：
+
+假設 www-data （可能是其他東西）是您的網站伺服器使用者。
+
+```
+sudo chown -R www-data:www-data /path/to/your/laravel/root/directory
+```
+
+如果你這樣做，網頁伺服器擁有所有文件，也是群組，並且你在上傳文件或透過FTP 處理文件時會遇到一些問題，因為你的FTP 用戶端將以你的身分登錄，而不是你的網頁伺服器，所以將您的使用者新增至網頁伺服器使用者群組：
+```
+sudo usermod -a -G www-data ubuntu
+```
