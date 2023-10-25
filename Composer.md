@@ -41,7 +41,7 @@ npm run dev 用于手动构建前端资源，通常用于开发环境的初始�
 
 * npm install
 
-> 依據 package.jso 安裝js套件，產生 node_modules 資料夾
+> 依據 package.json 安裝js套件，產生 node_modules 資料夾
 
 > 並產生  package-lock.json
 
