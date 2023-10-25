@@ -23,3 +23,9 @@ NVM 全称 Node Version Manager，是一个管理 NodeJS 版本的工具。
 
 安装包下载地址： [https://github.com/coreybutler/nvm-windows/releases](https://links.jianshu.com/go?to=https%3A%2F%2Fgithub.com%2Fcoreybutler%2Fnvm-windows%2Freleases)
 
+
+### npm ERR! fatal: could not create leading directories of '/root/.npm/_cacache/tmp/git-clone-e5348d89': Permission denied
+
+https://stackoverflow.com/questions/49017385/permission-denied-while-trying-to-create-leading-directories-of-git-clone
+
+
