@@ -37,3 +37,22 @@ npm -v查看版本信息：7.x与6.x之间的兼容问题
 
 8.19.3
 
+
+[npm 更新升级（最新版本 | 指定版本）](https://www.cnblogs.com/zhangyouwu/p/17163043.html)
+
+1.查看 npm 当前版本
+
+npm -v
+2.清理 npm 缓存数据
+
+npm cache clean --force
+3.更新到最新版本
+
+npm install -g npm
+4.更新到指定版本
+
+npm -g install npm@6.8.0
+或者
+
+npm i npm@6 -g
+
