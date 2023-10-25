@@ -15,6 +15,16 @@ composer update
 ```
 composer -V
 ```
+
+* composer install,update 說明
+```
+当运行 composer install 时，Composer 使用 composer.lock 来安装确切的依赖版本，以确保环境的一致性。如果没有 composer.lock 文件，它将根据 composer.json 安装依赖，然后生成一个新的 composer.lock 文件。
+当运行 composer update 时，Composer 会忽略 composer.lock，并根据 composer.json 中的版本限制更新依赖包到最新的兼容版本。
+总之，composer.json 用于定义依赖和要求，而 composer.lock 用于记录实际安装的依赖的确切版本，以确保项目的稳定性和一致性。通常情况下，你不应手动编辑 composer.lock 文件，而应该通过修改 composer.json 文件来管理依赖的版本要求。
+```
+
+
+
 ## Composer管理相依性 [#](https://ithelp.ithome.com.tw/articles/10136653)
 
 
