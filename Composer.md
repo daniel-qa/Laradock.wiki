@@ -22,7 +22,8 @@ composer -V
 
 * 如果没有 composer.lock 文件，它将根据 composer.json 安装依赖，然后生成一个新的 composer.lock 文件。
 
-* 当运行 composer update 时，Composer 会忽略 composer.lock，并根据 composer.json 中的版本限制更新依赖包到最新的兼容版本。
+* 当运行 composer update 时，Composer 会忽略 composer.lock，
+  并根据 composer.json 中的版本限制更新依赖包到最新的兼容版本。
 
 总之，composer.json 用于定义依赖和要求，而 composer.lock 用于记录实际安装的依赖的确切版本，以确保项目的稳定性和一致性。
 
