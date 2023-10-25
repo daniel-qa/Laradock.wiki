@@ -5,3 +5,21 @@ https://www.jianshu.com/p/15fe1ff99bd2
 还是失败的话，同时删掉 node_modules 和 package-lock.json，再重新 npm install。
 
 还是失败的话，同时删掉 node_modules 和 package-lock.json 后，并删除缓存： **npm cache clean --force**。
+
+
+
+* **npm install 报了 python 找不到**
+
+npm install 运行报错 “ Can‘t find Python executable “python“, you can set the PYTHON env variable.”
+
+这时候应该是node版本对不上，系统安装了比较新版本的node，而项目比较旧，是用老版本的node安装npm的。要是项目比较多，且有偶尔会并行开发的话，建议安装nvm，非常轻量，就可以
+轻松切换不同的node版本。
+
+（1）nvm
+
+NVM 全称 Node Version Manager，是一个管理 NodeJS 版本的工具。
+
+（2）nvm下载
+
+安装包下载地址： [https://github.com/coreybutler/nvm-windows/releases](https://links.jianshu.com/go?to=https%3A%2F%2Fgithub.com%2Fcoreybutler%2Fnvm-windows%2Freleases)
+
