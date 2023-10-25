@@ -1,5 +1,11 @@
 https://ithelp.ithome.com.tw/articles/10219270
 
+* 安裝缺少的套件 
+> 用 root 身分進入，安裝 npm install 提示缺少的套件
+```
+apt-get install libpng-dev
+```
+
 laradock會自動啟動workspace這個容器 
 
 
