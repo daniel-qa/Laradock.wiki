@@ -31,6 +31,8 @@ https://stackoverflow.com/questions/49017385/permission-denied-while-trying-to-c
 
 [npm版本兼容导致的npm ERR! ERESOLVE unable to resolve dependency tree](https://www.cnblogs.com/it-people/p/15500753.html)
 
+npm -v查看版本信息：7.x与6.x之间的兼容问题
+
 * npm -v
 
 8.19.3
