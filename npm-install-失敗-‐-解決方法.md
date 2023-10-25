@@ -29,3 +29,7 @@ NVM 全称 Node Version Manager，是一个管理 NodeJS 版本的工具。
 https://stackoverflow.com/questions/49017385/permission-denied-while-trying-to-create-leading-directories-of-git-clone
 
 
+
+* npm -v
+8.19.3
+
