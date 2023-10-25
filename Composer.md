@@ -69,7 +69,7 @@ npm install 用于安装项目的依赖包，而 npm update 用于更新这些�
 通常情况下，你在设置新项目或添加新依赖时会使用 npm install，而在需要更新依赖版本时使用 npm update。
 ```
 
-* [npm install 失敗 - 解決方法]()
+* [npm install 失敗 - 解決方法](https://github.com/daniel-qa/Laradock/wiki/npm-install-%E5%A4%B1%E6%95%97-%E2%80%90-%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95)
 
 ## Composer管理相依性 [#](https://ithelp.ithome.com.tw/articles/10136653)
 
