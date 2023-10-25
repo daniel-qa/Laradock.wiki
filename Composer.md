@@ -39,6 +39,26 @@ npm run dev 用于手动构建前端资源，通常用于开发环境的初始�
 
 ```
 
+* npm install
+
+> 依據 package.jso 安裝js套件，產生 node_modules 資料夾
+
+> 並產生  package-lock.json
+
+```
+npm install 是一个用于安装 JavaScript 包和依赖项的 npm 命令。
+
+通常，它用于在项目目录中安装在项目的 package.json 文件中列出的所有依赖项。
+
+具体来说，运行 npm install 将执行以下操作：
+
+打开项目目录中的 package.json 文件，查找其中列出的依赖项和其版本要求。
+
+使用 npm（Node Package Manager）来下载并安装这些依赖项。npm将自动下载依赖包并将它们保存在项目目录的 node_modules 文件夹中。
+
+安装过程中，npm还会生成一个 package-lock.json 文件，其中包含了确切安装的依赖项的详细信息，以确保项目在不同环境下拥有相同的依赖版本。
+
+```
 
 
 ## Composer管理相依性 [#](https://ithelp.ithome.com.tw/articles/10136653)
