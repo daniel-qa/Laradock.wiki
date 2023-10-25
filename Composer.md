@@ -29,6 +29,14 @@ composer -V
 通常情况下，你不应手动编辑 composer.lock 文件，而应该通过修改 composer.json 文件来管理依赖的版本要求。
 ```
 
+* npm run dev , watch
+```
+npm run dev 用于手动构建前端资源，通常用于开发环境的初始化构建，而 npm run watch 用于在开发过程中实时监视文件更改并自动重新构建资源，以便快速查看和调试效果。
+
+通常，你在开发期间会使用 npm run watch 以提高开发效率。
+
+```
+
 
 
 ## Composer管理相依性 [#](https://ithelp.ithome.com.tw/articles/10136653)
