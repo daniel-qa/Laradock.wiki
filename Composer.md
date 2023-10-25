@@ -56,7 +56,8 @@ npm install 是一个用于安装 JavaScript 包和依赖项的 npm 命令。
 
 使用 npm（Node Package Manager）来下载并安装这些依赖项。npm将自动下载依赖包并将它们保存在项目目录的 node_modules 文件夹中。
 
-安装过程中，npm还会生成一个 package-lock.json 文件，其中包含了确切安装的依赖项的详细信息，以确保项目在不同环境下拥有相同的依赖版本。
+安装过程中，npm还会生成一个 package-lock.json 文件，其中包含了确切安装的依赖项的详细信息，
+以确保项目在不同环境下拥有相同的依赖版本。
 
 ```
 
