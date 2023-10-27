@@ -12,7 +12,9 @@ package-lock.json 包含确切的依赖项版本，以及所有依赖项的依�
 * package.json 和 package-lock.json 中的依赖版本不匹配时
 
 ```
-依赖项的版本变动：在执行 npm install 或 npm update 时，npm 会根据 package.json 中定义的版本范围来尝试安装更新的依赖项版本。
+依赖项的版本变动：在执行 npm install 或 npm update 时，npm 会根据 package.json 
+中定义的版本范围来尝试安装更新的依赖项版本。
+
 如果新版本与 package-lock.json 中的版本不匹配，会导致不一致性。
 
 运行 npm install：然后，运行 npm install 命令，它将根据 package.json 和 package-lock.json 中的信息重新安装依赖项，
