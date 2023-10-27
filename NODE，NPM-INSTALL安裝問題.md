@@ -1,37 +1,17 @@
-### NODE，NPM INSTALL安裝問題
+## NODE，NPM INSTALL安裝問題
 
-https://www.runoob.com/w3cnote/composer-install-and-usage.html
 
-* 進入容器中的程式資料夾，有 composer.json 的資料夾
-
-執行下列指令
-
+### package.json 和 package-lock.json 的差異
 
 ```
-composer install
-
-composer update
+package.json 中列出的依赖项通常只包含主要版本（例如，"express": "^4.17.1" 表示允许安装 4.17.1 版本以及其次要和补丁版本的更新）。
+package-lock.json 包含确切的依赖项版本，以及所有依赖项的依赖树，包括主要、次要和补丁版本。
 ```
-
-* 檢查
+* 生成方式:
 ```
-composer -V
+package.json 通常由开发者手动编辑，以列出项目的依赖项和其他配置信息。
+package-lock.json 由 npm 自动生成，通常在运行 npm install 或 npm ci 时生成。
 ```
-
-* composer install,update 說明
-```
-* 当运行 composer install 时，Composer 使用 composer.lock 来安装确切的依赖版本，以确保环境的一致性。
-
-* 如果没有 composer.lock 文件，它将根据 composer.json 安装依赖，然后生成一个新的 composer.lock 文件。
-
-* 当运行 composer update 时，Composer 会忽略 composer.lock，
-  并根据 composer.json 中的版本限制更新依赖包到最新的兼容版本。
-
-总之，composer.json 用于定义依赖和要求，而 composer.lock 用于记录实际安装的依赖的确切版本，以确保项目的稳定性和一致性。
-
-通常情况下，你不应手动编辑 composer.lock 文件，而应该通过修改 composer.json 文件来管理依赖的版本要求。
-```
-
 * npm run dev , watch
 ```
 npm run dev 用于手动构建前端资源，通常用于开发环境的初始化构建，
@@ -72,6 +52,40 @@ npm install 用于安装项目的依赖包，而 npm update 用于更新这些�
 ```
 
 * [npm install 失敗 - 解決方法](https://github.com/daniel-qa/Laradock/wiki/npm-install-%E5%A4%B1%E6%95%97-%E2%80%90-%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%B3%95)
+
+### Composer 安裝/更新
+https://www.runoob.com/w3cnote/composer-install-and-usage.html
+
+* 進入容器中的程式資料夾，有 composer.json 的資料夾
+
+執行下列指令
+
+
+```
+composer install
+
+composer update
+```
+
+* 檢查
+```
+composer -V
+```
+
+* composer install,update 說明
+```
+* 当运行 composer install 时，Composer 使用 composer.lock 来安装确切的依赖版本，以确保环境的一致性。
+
+* 如果没有 composer.lock 文件，它将根据 composer.json 安装依赖，然后生成一个新的 composer.lock 文件。
+
+* 当运行 composer update 时，Composer 会忽略 composer.lock，
+  并根据 composer.json 中的版本限制更新依赖包到最新的兼容版本。
+
+总之，composer.json 用于定义依赖和要求，而 composer.lock 用于记录实际安装的依赖的确切版本，以确保项目的稳定性和一致性。
+
+通常情况下，你不应手动编辑 composer.lock 文件，而应该通过修改 composer.json 文件来管理依赖的版本要求。
+```
+
 
 ## Composer管理相依性 [#](https://ithelp.ithome.com.tw/articles/10136653)
 
