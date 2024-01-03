@@ -1,3 +1,5 @@
+* [重新讀取 .env]()
+
 * [啟動/停止指定服務](https://github.com/daniel-qa/Laradock/wiki/%E5%95%9F%E5%8B%95-%E5%81%9C%E6%AD%A2%E6%8C%87%E5%AE%9A%E6%9C%8D%E5%8B%99)
 
 
