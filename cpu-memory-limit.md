@@ -30,3 +30,18 @@ services:
 ; http://php.net/memory-limit
 memory_limit = 128M
 ```
+
+/usr/local/etc/php/php.ini
+
+> 找到 php.ini 後
+
+> 使用 grep "memory" php.ini 
+
+> 取得 memory limit
+
+```
+; Maximum amount of memory a script may consume (128MB)
+; http://php.net/memory-limit
+memory_limit = 256M
+``` 
+
