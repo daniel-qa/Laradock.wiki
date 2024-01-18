@@ -16,3 +16,12 @@ services:
     cpus: "0.5"
     mem_limit: "512M"
 ```
+
+## PHP　Memory 限制
+
+* php.ini
+```
+; Maximum amount of memory a script may consume (128MB)
+; http://php.net/memory-limit
+memory_limit = 128M
+```
