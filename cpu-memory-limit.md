@@ -29,6 +29,19 @@ docker inspect --format='{{.HostConfig.CPUShares}}' container_id
 },
 ```
 **設定為 0，代表沒有限制**
+```
+docker inspect laradock_nginx_1 | grep CpuShares
+            "CpuShares": 0,
+
+docker inspect laradock_nginx_1 | grep Memory
+            "Memory": 0,
+            "KernelMemory": 0,
+            "KernelMemoryTCP": 0,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+```
+
 
 
 
