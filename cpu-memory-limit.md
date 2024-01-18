@@ -13,6 +13,13 @@ docker info
 ```
 > 在輸出中，你會看到一些有關 Docker 引擎的資訊，包括 CPU 和內存的默認值。
 
+### 要查看單個容器的 CPU 和內存限制，可以使用以下命令：
+
+```
+docker inspect --format='{{.HostConfig.CPUShares}}' container_id
+```
+
+
 ***
 
 ```
