@@ -13,6 +13,7 @@ docker info
 ```
 > 在輸出中，你會看到一些有關 Docker 引擎的資訊，包括 CPU 和內存的默認值。
 
+***
 
 ```
   deploy:
