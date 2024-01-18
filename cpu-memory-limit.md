@@ -20,6 +20,11 @@ services:
 ## PHP　Memory 限制
 
 * php.ini
+
+> 進入容器後，你可以使用以下命令找到 php.ini 文件的位置：
+
+> php --ini
+
 ```
 ; Maximum amount of memory a script may consume (128MB)
 ; http://php.net/memory-limit
