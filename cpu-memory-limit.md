@@ -29,7 +29,7 @@ docker inspect --format='{{.HostConfig.CPUShares}}' container_id
 },
 ```
 **設定為 0，代表沒有限制**
-<font color="red">紅色</font>
+
 
 
 ***
