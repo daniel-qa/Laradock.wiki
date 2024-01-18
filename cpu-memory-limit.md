@@ -1,5 +1,12 @@
 # cpu memory limit
 
+* 關於預設值
+```
+Docker Compose 本身沒有提供默認的 CPU 和內存限制，而是將其交給 Docker 引擎來處理。因此，如果在 Laradock 的 docker-compose.yml 文件中沒有明確指定 cpus 和 mem_limit，則會使用 Docker 的默認值。
+```
+
+
+
 ```
   deploy:
     resources:
