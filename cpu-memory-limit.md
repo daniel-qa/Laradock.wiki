@@ -19,6 +19,18 @@ docker info
 docker inspect --format='{{.HostConfig.CPUShares}}' container_id
 ```
 
+> 使用 docker inpsect ，找到 Cpu  和 memory 的設定
+
+```
+"HostConfig": {
+    "CpuShares": 0,
+    "Memory": 0,
+    // 其他配置...
+},
+```
+設定為 0，代表沒有限制
+
+
 
 ***
 
