@@ -1,5 +1,18 @@
 # cpu memory limit
 
+```
+docker inspect laradock_mysql_1 | grep -E 'Memory|CpuShares'
+            "CpuShares": 0,
+            "Memory": 0,
+            "KernelMemory": 0,
+            "KernelMemoryTCP": 0,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+```
+> 0 代表無預設值(無限制)
+
+***
+
 * 關於預設值
 ```
 Docker Compose 本身沒有提供默認的 CPU 和內存限制，而是將其交給 Docker 引擎來處理。
