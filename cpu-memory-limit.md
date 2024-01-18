@@ -7,11 +7,11 @@ Docker Compose 本身沒有提供默認的 CPU 和內存限制，而是將其交
 ```
 ## docker 引擎的 cpu,memory 預設值
 
+* 使用以下命令查看 Docker 配置資訊：
 ```
 docker info
-
-在輸出中，你會看到一些有關 Docker 引擎的資訊，包括 CPU 和內存的默認值。
 ```
+> 在輸出中，你會看到一些有關 Docker 引擎的資訊，包括 CPU 和內存的默認值。
 
 
 ```
