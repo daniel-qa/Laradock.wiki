@@ -42,7 +42,9 @@ docker inspect laradock_nginx_1 | grep Memory
             "MemorySwappiness": null,
 ```
 
-
+```
+docker inspect CONTAINER_ID_OR_NAME | grep -E 'Memory|CpuShares'
+```
 
 
 ***
