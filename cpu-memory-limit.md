@@ -28,7 +28,7 @@ docker inspect --format='{{.HostConfig.CPUShares}}' container_id
     // 其他配置...
 },
 ```
-設定為 0，代表沒有限制
+**設定為 0，代表沒有限制**
 
 
 
