@@ -2,6 +2,8 @@
 
 ```
 docker-compose exec -u laradock workspace bash
+
+# apt-get install 安裝套件，還是要用 root 身分，才有足夠權限安裝
 ```
 
 
