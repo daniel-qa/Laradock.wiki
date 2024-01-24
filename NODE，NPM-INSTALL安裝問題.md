@@ -6,7 +6,15 @@ docker-compose exec -u laradock workspace bash
 # apt-get install 安裝套件，還是要用 root 身分，才有足夠權限安裝
 # npm i，這是 npm install 的縮寫
 ```
+```
+ “getaddrinfo ENOENT” 是一个错误消息，它通常在网络编程中出现。它表示在尝试解析主机名或服务时，找不到相应的条目。这可能是由于无法解析主机名、网络连接问题或服务不可用等原因引起的。
 
+1.找到套件提供網站的 ip，再加到 更新清單
+2.如果問題仍然存在，您可能需要檢查防火牆或代理設置，以確保它們不會阻礙 npm 訪問網絡。
+3.此外，您可以嘗試更改 npm 的 registry，使用國內的 registry（如淘寶 NPM 鏡像）：
+
+npm config set registry https://registry.npm.taobao.org
+```
 
 ### package.json 和 package-lock.json 的差異
 
