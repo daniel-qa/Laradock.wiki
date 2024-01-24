@@ -1,5 +1,9 @@
 ## NODE，NPM INSTALL安裝問題
 
+```
+docker-compose exec -u laradock workspace bash
+```
+
 
 ### package.json 和 package-lock.json 的差異
 
